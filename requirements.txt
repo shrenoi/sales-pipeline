@@ -1,0 +1,8 @@
+pandas
+duckdb
+great-expectations
+scikit-learn
+streamlit
+plotly
+kaggle
+loguru

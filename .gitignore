@@ -1,0 +1,8 @@
+venv/
+data/raw/
+data/staging/
+data/warehouse/
+ml/model.pkl
+__pycache__/
+*.pyc
+.env
